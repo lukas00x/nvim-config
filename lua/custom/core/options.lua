@@ -17,3 +17,5 @@ vim.opt.expandtab = true
 -- Enable highlighting of the current line
 vim.opt.cursorline = true
 
+-- Enable srolloff for some context
+vim.opt.scrolloff=8

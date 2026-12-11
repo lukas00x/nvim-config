@@ -19,3 +19,7 @@ vim.opt.cursorline = true
 
 -- Enable srolloff for some context
 vim.opt.scrolloff=8
+
+-- Vertical guide
+vim.opt.colorcolumn="80"
+
